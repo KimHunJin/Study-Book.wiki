@@ -20,7 +20,7 @@ number| int | bus number
 ```
 ### output
 
-**needs data**
+**Data to be used in other APIs**
 
 data | type | explain
 -----|------|------
@@ -100,7 +100,7 @@ type | int | bus type
 
 ### output
 
-**needs data**
+**Data to be used in other APIs**
 
 data | type | explain
 -----|------|------
