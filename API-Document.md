@@ -13,6 +13,11 @@ key | value | explain
 ----|------|-----
 number| int | bus number
 
+* example
+
+```
+142.93.114.140:3000/api/searchBus?number=1153
+```
 ### output
 
 **needs data**
